@@ -61,9 +61,9 @@ export default function Contact() {
     <div className="animate-fade-in">
       <section className="relative flex min-h-[45vh] items-end overflow-hidden">
         <img
-          src="/images/cavediversentrance.webp"
-          alt="Two cave divers silhouetted against sunlight at a cave entrance"
-          {...imageSize('/images/cavediversentrance.webp')}
+ src="/images/contacttanks.webp"
+ alt="Two rigged sidemount cylinders with regulators standing at the edge of a training pool"
+ {...imageSize('/images/contacttanks.webp')}
           {...ABOVE_THE_FOLD}
           className="absolute inset-0 h-full w-full object-cover"
         />
