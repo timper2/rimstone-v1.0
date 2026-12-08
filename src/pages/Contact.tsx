@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ABOVE_THE_FOLD, PEXELS_SIZE } from '@/lib/images';
+import { ABOVE_THE_FOLD, imageSize } from '@/lib/images';
 import {
   AlertCircle,
   CheckCircle2,
@@ -61,9 +61,9 @@ export default function Contact() {
     <div className="animate-fade-in">
       <section className="relative flex min-h-[45vh] items-end overflow-hidden">
         <img
-          src="https://pexels.com"
-          alt="Diver silhouette in sunlit water"
-          {...PEXELS_SIZE}
+ src="/images/gearcart.webp"
+ alt="Garden cart loaded with sidemount harnesses, a cylinder, fins and regulator hoses, parked on sandy ground beside a truck"
+ {...imageSize('/images/gearcart.webp')}
           {...ABOVE_THE_FOLD}
           className="absolute inset-0 h-full w-full object-cover"
         />
