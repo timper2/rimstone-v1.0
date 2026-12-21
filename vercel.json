@@ -17,7 +17,12 @@
       "dest": "/api/$1"
     },
     {
-      "src": "/(sidemount|cave|technical|rebreather|tryout|services|about|contact)/?",
+      "src": "/review/?",
+      "status": 302,
+      "headers": { "Location": "https://g.page/r/CQ13AsEKqJkkEBM/review" }
+    },
+    {
+      "src": "/(sidemount|cave|technical|rebreather|tryout|services|about|contact|reviews)/?",
       "dest": "/$1/index.html"
     },
     {

@@ -3,6 +3,7 @@ import type { NavigateFn } from '@/lib/useRouter';
 import { ABOVE_THE_FOLD, BELOW_THE_FOLD, imageSize } from '@/lib/images';
 import CtaBanner from '@/components/CtaBanner';
 import FaqSection from '@/components/FaqSection';
+import HomeReviews from '@/components/HomeReviews';
 
 interface HomeProps {
   navigate: NavigateFn;
@@ -423,6 +424,8 @@ export default function Home({ navigate }: HomeProps) {
           </ul>
         </div>
       </section>
+
+      <HomeReviews navigate={navigate} />
 
       <FaqSection />
 

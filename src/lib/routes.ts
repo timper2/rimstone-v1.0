@@ -8,6 +8,7 @@ export type RouteId =
   | 'contact'
   | 'services'
   | 'about'
+  | 'reviews'
   | 'notfound';
 
 /** Not in ROUTES, so it stays out of the navbar and sitemap. Prerendered to dist/404.html. */
@@ -33,6 +34,7 @@ export const ROUTES: RouteDef[] = [
   { id: 'services', path: '/services', label: 'Services', short: 'Services', priority: 0.7 },
   { id: 'about', path: '/about', label: 'About', short: 'About', priority: 0.6 },
   { id: 'contact', path: '/contact', label: 'Contact', short: 'Contact', priority: 0.6 },
+  { id: 'reviews', path: '/reviews', label: 'Reviews', short: 'Reviews', priority: 0.6 },
 ];
 
 export function pathToRoute(path: string): RouteId {
