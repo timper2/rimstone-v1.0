@@ -17,6 +17,7 @@ export default function Footer({ navigate }: FooterProps) {
   const exploreLinks: { label: string; route: RouteId }[] = [
     { label: 'Services', route: 'services' },
     { label: 'About', route: 'about' },
+    { label: 'Reviews', route: 'reviews' },
     { label: 'Contact', route: 'contact' },
   ];
 

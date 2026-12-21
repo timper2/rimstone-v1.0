@@ -46,6 +46,11 @@ const PAGE_META: Record<RouteId, { title: string; description: string }> = {
     title: `Contact · ${SITE_NAME}`,
     description: 'Book a sidemount, cave, technical or rebreather course. Email tim@rimstonediving.com or call/text +1 (206) 227-9715.',
   },
+  reviews: {
+    title: `Reviews & Testimonials · ${SITE_NAME}`,
+    description:
+      'Reviews from long-time cave, CCR and technical diving students of Tim Perrault in Fort White, Florida. Leave your own on Google or Facebook.',
+  },
   notfound: {
     title: `Page Not Found · ${SITE_NAME}`,
     description: 'This page does not exist. Browse sidemount, cave, technical and rebreather courses at Rimstone Technical Diving.',
